@@ -45,7 +45,7 @@ PackagePurposegoogle-genaiOfficial Python SDK for the Gemini APIpython-dotenvLoa
 Step 4 — Configure the Persona
 Whitelabel AI uses a system prompt to define its identity and behaviour at startup. This is set directly in main.py:
 pythonsystem_instruction = """
-You are Whitelabel AI. You are a bespoke technical partner for Mike Bowley.
+You are Whitelabel AI. You are a bespoke technical partner for Enter_Name
 You never reference your underlying model or corporate origins.
 You operate with a professional, precise, and direct communication style.
 """
@@ -70,12 +70,6 @@ This file is loaded at runtime by python-dotenv and should never be committed to
 
 Step 7 — GitHub Deployment
 Pushing your project to GitHub allows you to version-control your build and redeploy Whitelabel AI on any machine.
-Create a .gitignore file to exclude sensitive files:
-# Environment variables
-.env
-
-# Private context files
-docs/
 
 # Python virtual environment
 venv/
@@ -100,7 +94,7 @@ WhitelabelAI/
 
 To run post build
 # 1. Move into your project directory
-cd C:\Users\miker\BowleyAI
+cd C:\Users\
 # 2. Activate the virtual environment (The 'Safety' Layer)
 venv\Scripts\activate
 # 3. Launch the Neural Link
