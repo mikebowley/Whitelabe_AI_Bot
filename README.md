@@ -13,8 +13,10 @@ A private, whitelabel adaptation of the Gemini 3.1 Flash-Lite core. It is optimi
 ## 🚀 INITIALIZATION
 
 ### 1. Prep the Rig
-Ensure Python is installed and the path is mapped. Initialize your virtual environment:
+Ensure Python is installed and the path is mapped. Initialise your virtual environment:
 ```bash
 python -m venv venv
 source venv/bin/activate  # Mac/Linux
 .\venv\Scripts\activate   # Windows
+
+Follow the README.md for the steps taken
