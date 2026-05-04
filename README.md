@@ -98,5 +98,13 @@ WhitelabelAI/
 ├── .gitignore
 └── README.md
 
+To run post build
+# 1. Move into your project directory
+cd C:\Users\miker\BowleyAI
+# 2. Activate the virtual environment (The 'Safety' Layer)
+venv\Scripts\activate
+# 3. Launch the Neural Link
+python main.py
+
 Summary
 StepAction1Generate a Gemini API key2Set up a Python virtual environment3Install google-genai and python-dotenv4Define the assistant's persona via system prompt5Add persistent memory via context files6Secure the API key using .env7Push to GitHub with a .gitignore in place
